@@ -1,0 +1,20 @@
+============================================================================
+ADVENT OF CODE 2026 - ENTREGA 1/2
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
+============================================================================ 
+
+Grupo / Integrantes: 5MillonesdePoder: [Pau, Olmos Nuño] [Andreu, Marco Martínez] [Diego, Rey Sánchez]
+
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
+[ ] NO se ha utilizado ninguna herramienta de IA. 
+[x] SÍ se ha utilizado asistencia por IA. 
+ 
+EN CASO AFIRMATIVO: 
+- Herramienta(s) usada(s): Gemini
+
+- Uso principal: Debugging y uso de funciones de librería (Básicamente, si queremos implementar un algoritmo específico, hemos preguntado si había una función librería que ya lo hiciera para centrarnos en la lógica. Ej. Usar la clase pair de algorithm para los pares en vez de crear una clase)
+
+ 
+Declaración (marca la casilla)
+[x] Confirmamos que el código compila sin errores y hemos leído y respetamos 
+    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
