@@ -1,6 +1,6 @@
 =======================================================
 
-  DIAS ENTREGADOS: 1
+  DIAS ENTREGADOS: 1, 6
 
 =======================================================
 
@@ -16,3 +16,14 @@
 	->Windows (PowerShell): Get-Content input.txt | .\Day1.exe
 
 =======================================================
+
+  DIA 6: 
+    ·Solución: Grafos
+    
+	·Compilación: g++ -o Day7 Day7.cpp
+    
+	·Ejecución:
+	
+	->Linux, Mac: ./Day7 < input.txt
+	
+	->Windows (PowerShell): Get-Content input.txt | .\Day7.exe
