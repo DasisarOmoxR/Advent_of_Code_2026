@@ -20,18 +20,20 @@
   DIA 6: 
     ·Solución: Grafos
     
-	·Compilación: g++ -o Day7 Day7.cpp
+	·Compilación: g++ -o Day6 Day6.cpp
     
 	·Ejecución:
 	
-	->Linux, Mac: ./Day7 < input.txt
+	->Linux, Mac: ./Day6 < input.txt
 	
-	->Windows (PowerShell): Get-Content input.txt | .\Day7.exe
+	->Windows (PowerShell): Get-Content input.txt | .\Day6.exe
 
 =======================================================
 
  DIA 7:
  	·Solución: árboles
+
+	·Compilación: g++ -o Day7 Day7.cpp
 
 	·Ejecución:
 	
