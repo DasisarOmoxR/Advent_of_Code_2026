@@ -1,6 +1,6 @@
 =======================================================
 
-  DIAS ENTREGADOS: 1, 6
+  DIAS ENTREGADOS: 1, 6, 7
 
 =======================================================
 
@@ -22,6 +22,17 @@
     
 	·Compilación: g++ -o Day7 Day7.cpp
     
+	·Ejecución:
+	
+	->Linux, Mac: ./Day7 < input.txt
+	
+	->Windows (PowerShell): Get-Content input.txt | .\Day7.exe
+
+=======================================================
+
+ DIA 7:
+ 	·Solución: árboles
+
 	·Ejecución:
 	
 	->Linux, Mac: ./Day7 < input.txt
