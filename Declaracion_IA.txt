@@ -18,3 +18,13 @@ EN CASO AFIRMATIVO:
 Declaración (marca la casilla)
 [x] Confirmamos que el código compila sin errores y hemos leído y respetamos 
     las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
+
+Prompts IA:
+ - Day1:
+  ·Explicame como funciona partial_sort
+  ·Como funciona auto para las variables?
+  ·Como se hacía para que el código lea de un archivo input?
+ - Day6:
+  ·Hay errores de lógica en mi código? (se le pasa el enunciado y el código usado por imagen)
+ - Day7:
+  ·Me da error de compilación (se le pasan los errores de compilación pr imagen)
